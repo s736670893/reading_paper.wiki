@@ -15,7 +15,7 @@
 ***
 # Results
 ## 评估不同分子数据的预后能力
-我们关注四中TCGA癌症类型：肾透明细胞癌（KIRC）,多形性成胶质细胞瘤（GBM），卵巢浆液性囊腺癌（OV）和肺鳞状细胞癌（LUSC）。选择这些癌症类型是因为它们的TCGA数据集包括具有足够的随访时间的生存数据以及具有由多种类型的分子数据表征的足够的样品。 TCGA队列的总生存模式类似于之前出版物中报道的那些。对于每种癌症类型，我们编制了一个核心样本集，其中每个样本具有可用于总体存活时间，临床变量（例如性别，年龄，肿瘤分期和分级），并且五种类型的分子数据中的至少四中有关基因表达（（i）SCNA：[Affymetrix Human SNP Array 6.0](http://blog.sina.com.cn/s/blog_4a3da4ec0100a37i.html)）,〜100个臂或焦点改变;（ii）DNA甲基化：Illumina的DNA甲基化的微阵列，〜20000种的基因;（iii）mRNA表达：安捷伦244ķ微阵列或Illumina公司;（iv）微小RNA（miRNA）表达：安捷伦人miRNA特异性微阵列或Illumina miRNA-seq，> 500个微RNA;（v）蛋白质表达：反相蛋白质阵列，〜170个蛋白质）（表格1）。![table1](C:\Users\sang\Desktop\1.jpg)
+我们关注四中TCGA癌症类型：肾透明细胞癌（KIRC）,多形性成胶质细胞瘤（GBM），卵巢浆液性囊腺癌（OV）和肺鳞状细胞癌（LUSC）。选择这些癌症类型是因为它们的TCGA数据集包括具有足够的随访时间的生存数据以及具有由多种类型的分子数据表征的足够的样品。 TCGA队列的总生存模式类似于之前出版物中报道的那些。对于每种癌症类型，我们编制了一个核心样本集，其中每个样本具有可用于总体存活时间，临床变量（例如性别，年龄，肿瘤分期和分级），并且五种类型的分子数据中的至少四中有关基因表达（（i）SCNA：[Affymetrix Human SNP Array 6.0](http://blog.sina.com.cn/s/blog_4a3da4ec0100a37i.html)）,〜100个臂或焦点改变;（ii）DNA甲基化：Illumina的DNA甲基化的微阵列，〜20000种的基因;（iii）mRNA表达：安捷伦244ķ微阵列或Illumina公司;（iv）微小RNA（miRNA）表达：安捷伦人miRNA特异性微阵列或Illumina miRNA-seq，> 500个微RNA;（v）蛋白质表达：反相蛋白质阵列，〜170个蛋白质）（表格1）。
 
 
 
